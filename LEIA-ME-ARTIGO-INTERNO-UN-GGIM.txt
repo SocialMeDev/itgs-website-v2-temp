@@ -1,0 +1,7 @@
+Notícia UN-GGIM África — atualização para artigo interno no ITGS
+
+- O card do blog e o card de Conhecimento/Home levam a artigo.html?slug=thierry-jean-afa-codes-enderecamento-digital-un-ggim-africa-2026.
+- O artigo interno contém título, data, capa ilustrativa, resumo e quatro parágrafos originais em PT/EN/ES.
+- O botão final abre a publicação original no LinkedIn em nova aba.
+- O painel admin/blog.php tem campo opcional “Texto do artigo” por idioma, que permite editar e preservar esse conteúdo quando houver novos salvamentos.
+- Nenhum outro artigo foi alterado editorialmente.

@@ -1,0 +1,4 @@
+Rodapé atualizado nas versões PT, EN e ES, incluindo 404.html:
+Instagram: https://www.instagram.com/instituto.itgs/
+LinkedIn: https://www.linkedin.com/company/institutoitgs
+Os links abrem em nova aba. Mantidos os ícones YouTube e e-mail.

@@ -1,0 +1,11 @@
+BLOG ITGS — nova publicação
+
+Publicação: Thierry Jean destaca o AFA Codes e o endereçamento digital na UN-GGIM África
+Data do post: 21/10/2026
+Fonte: https://www.linkedin.com/posts/thierryjean_un-addressforall-overture-ugcPost-7518762641947926528-2eXJ/
+
+A notícia foi adicionada a assets/data/blog.json e ao arquivo de contingência assets/js/blog-posts.js.
+Ela aparece nos filtros do Blog e, por ser a mais recente, também na seção Conhecimento da Home, que consome a mesma base.
+O botão Saiba mais abre o LinkedIn em uma nova aba.
+A imagem de capa é ilustrativa e NÃO é uma fotografia do evento, pois a foto original não estava disponível para extração.
+O painel admin e o restante dos arquivos foram mantidos sem alteração.

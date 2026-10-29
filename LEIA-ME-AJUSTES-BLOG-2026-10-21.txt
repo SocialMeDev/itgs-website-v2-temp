@@ -1,0 +1,6 @@
+Ajustes realizados no blog:
+- Inseridas 3 novas notícias.
+- Atualizadas capas das notícias de Piloto, Teresina e Canoas com imagens ligadas ao tema/origem.
+- Inserido aviso "Imagem ilustrativa • gerada por IA" na capa de Fortaleza.
+- Gerada e aplicada imagem ilustrativa de mapa do Peru.
+- Aplicado corte da foto de Jundiaí para reduzir a parte da direita.

@@ -1,0 +1,20 @@
+SITE ITGS — ATUALIZAÇÕES DE 26/10/2026
+
+1. EXPERTISE > Projetos e Impacto
+Imagens de referência aplicadas aos sete cards expansíveis, em PT/EN/ES.
+As fotografias foram reaproveitadas do blog quando disponíveis.
+Para os projetos sem fotografia específica (AgSUS e DATAPREV), usamos ilustrações institucionais existentes no site; não representam registros fotográficos dos projetos.
+
+2. HOME > Conhecimento
+Eliminados os três cards estáticos, inclusive o título antigo incorreto sobre Inteligência Artificial.
+Agora a página mostra automaticamente as três notícias publicadas mais recentes do Blog, com títulos, datas, categorias, imagens e links da mesma base de dados (assets/data/blog.json), com o feed do Medium quando disponível.
+O conteúdo é sincronizado quando a página é carregada ou atualizada pelo visitante.
+As páginas PT/EN/ES carregam assets/js/blog.js e os arquivos auxiliares do blog.
+
+3. CONECTE-SE
+Telefone 61 99613-3799 alterado para WhatsApp: https://wa.me/5561996133799
+O outro telefone de suporte (61 99971-8095) permanece inalterado.
+
+PUBLICAÇÃO
+Publicar os arquivos completos para manter o blog, o painel e o conteúdo em sincronia.
+A atualização do feed Medium requer uma hospedagem que execute PHP e alcance o RSS.

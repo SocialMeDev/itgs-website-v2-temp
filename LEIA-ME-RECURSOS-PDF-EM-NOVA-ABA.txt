@@ -1,0 +1,19 @@
+ITGS — Alterações em PDFs / Recursos Vinculados
+
+1) Governança > Transparência > Recursos Vinculados:
+   Documento: Publicação no Diário Oficial da União — Termo de Fomento (2026)
+   Caminho: assets/_recursos_vinculados/Publicacao_DOU.pdf
+   O nome do arquivo foi padronizado sem acentos para evitar falhas de codificação na hospedagem.
+
+2) Todos os seis links locais de PDFs da Governança (Estatuto Social, dois Relatórios PPA,
+   duas Políticas Institucionais e a nova publicação do DOU) abrem em uma nova aba.
+   Links com atributo download foram substituídos por visualização normal.
+
+3) Links externos do Google Drive em Conhecimento já abriam em nova aba e foram preservados.
+
+4) O arquivo .htaccess indica Content-Disposition: inline e MIME application/pdf
+   em servidores Apache. Em outras hospedagens é necessário configurar o cabeçalho
+   Content-Disposition: inline e Content-Type: application/pdf no próprio servidor.
+   A visualização final também depende das preferências do navegador do visitante.
+
+5) Alterações aplicadas em português, inglês e espanhol.

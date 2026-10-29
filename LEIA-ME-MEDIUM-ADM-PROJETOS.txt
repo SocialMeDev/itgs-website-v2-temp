@@ -1,0 +1,37 @@
+ITGS — Atualização Blog / Medium / Projetos e Impacto — 26/10/2026
+
+1) Conhecimento > Notícias e Artigos (PT, EN, ES)
+- Exibe exclusivamente artigos do Medium AddressForAll, em cards no layout ITGS.
+- A base inicial contém publicações já conhecidas do Medium para evitar seção vazia.
+- O navegador consulta api/medium-feed.php. O servidor PHP consulta o RSS
+  https://medium.com/feed/@AddressForAll e guarda cache por seis horas.
+- Novos posts entram automaticamente quando o feed estiver disponível e o site
+  for acessado após o cache expirar. NÃO há push instantâneo do Medium.
+- O servidor deve suportar PHP 8+, HTTPS remoto via allow_url_fopen ou cURL.
+- Se o Medium negar acesso, aparecem artigos já disponíveis como contingência.
+- O botão Saiba mais abre a fonte original no Medium.
+
+2) Painel administrativo /admin/blog.php
+- Notícias criadas no painel são salvas em assets/data/blog.json.
+- O Blog e os cards da Home usam essa base ao recarregar a página.
+- Os artigos importados do Medium não são editados pelo painel do ITGS.
+- Corrigido limite de identificador de uma notícia antiga, que impedia salvar
+  a lista inteira. Galerias de fotos existentes são agora preservadas ao salvar.
+- Testado em ambiente PHP local: login, edição e nova publicação, envio de imagem,
+  preservação de galeria e bloqueio de acesso não autorizado.
+- Não foi possível testar o painel na hospedagem real do domínio.
+- A pasta assets/data precisa permitir gravação de blog.json e arquivos temporários;
+  assets/images/blog/uploads precisa permitir uploads pelo processo PHP.
+- Use HTTPS, faça backup de blog.json antes de publicar uma versão do site.
+  Nunca sobrescreva um blog.json que recebeu edições online mais recentes.
+
+3) Expertise > Projetos e Impacto
+- Sete cards expansíveis agora incluem link Saiba mais após a descrição detalhada.
+- Caruaru, Rede Urban95 e BANOC apontam para notícias internas do Blog ITGS.
+- Endereços na América Latina e dados abertos apontam para artigos relacionados
+  do Medium AddressForAll.
+- AgSUS e DATAPREV ainda não possuem uma notícia própria nos dados enviados;
+  por isso os links apontam para as tecnologias relacionadas no site ITGS.
+  Esses dois cards mostram a indicação "Conheça a tecnologia relacionada".
+
+IMPORTANTE: A publicação destes arquivos não foi executada no domínio.

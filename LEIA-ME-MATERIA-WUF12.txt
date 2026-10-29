@@ -1,0 +1,14 @@
+NOTÍCIA INCLUÍDA NO BLOG ITGS
+
+Título: ITGS marca presença no Fórum Urbano Mundial e destaca projetos de inovação e primeira infância
+Data cadastrada: 26/10/2026. Evento: 04–08/11/2024, Cairo.
+
+Incluído no blog PT, EN e ES com título, resumo e três parágrafos.
+Capa: assets/images/blog/wuf12-filipe-cameroun.webp
+Galeria: wuf12-filipe-wuf.webp e wuf12-filipe-academy.webp
+Notícia interna: artigo.html?slug=itgs-participa-wuf12-banoc-alertas-primeira-infancia
+
+Em "Leia também" inclui links: notícia interna sobre Jundiaí; estudo de caso Urban95 Vol. 3, capítulo 5; artigo BANOC.
+A notícia já está configurada para atualizar Home e blog com a mesma base de dados.
+
+Atenção: publicar somente após revisar conteúdo, datas e autorização de divulgação das fotografias. Faça backup de assets/data/blog.json no servidor antes de substituir para não apagar publicações feitas pelo ADM.
