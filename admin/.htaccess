@@ -1,0 +1,4 @@
+Options -Indexes
+<Files ".blog-config.php">
+    Require all denied
+</Files>
